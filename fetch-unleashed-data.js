@@ -214,6 +214,8 @@ async function main() {
       id: account.Id,
       name: account.Name,
       psaAccountStatus: account.TigerPaw_Account_Status__c || '',
+      webMigrationStatus: master.webMigrationStatus || 'Blank',
+      webMigrationDetails: master.webMigrationDetails || '',
       type: account.Type || '',
       vertical: account.Tigerpaw_Vertical__c || '',
       owner: account.Owner?.Name || account.Tigerpaw_Owner__c || '',
