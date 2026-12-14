@@ -112,10 +112,14 @@ async function main() {
            Tigerpaw_Owner__c, Contract_End_Date__c, Amount__c, Owner.Name
     FROM Account
     WHERE TigerPaw_Account_Status__c LIKE '%Unleashed%'
+      AND (Type = null OR Type != 'Churn')
     ORDER BY Name
   `);
-  const accountIds = accounts.map(account => account.Id);
-  const accountById = new Map(accounts.map(account => [account.Id, account]));
+  // Keep churned clients out even if the org uses a churn value in PSA status
+  // instead of Account Type.
+  const activeAccounts = accounts.filter(account => !/churn/i.test(`${account.Type || ''} ${account.TigerPaw_Account_Status__c || ''}`));
+  const accountIds = activeAccounts.map(account => account.Id);
+  const accountById = new Map(activeAccounts.map(account => [account.Id, account]));
   const masterById = loadMasterAccounts();
 
   let contacts = [];
@@ -192,7 +196,7 @@ async function main() {
     }
   }
 
-  const outputAccounts = accounts.map(account => {
+  const outputAccounts = activeAccounts.map(account => {
     const accountContacts = contacts.filter(contact => contact.AccountId === account.Id);
     const webinarContacts = accountContacts.map(contact => {
       const attendee = attendeeByEmail.get(String(contact.Email || '').trim().toLowerCase());
@@ -242,7 +246,7 @@ async function main() {
   const output = {
     generatedAt: new Date().toISOString(),
     source: {
-      accountFilter: "Salesforce Account.TigerPaw_Account_Status__c LIKE '%Unleashed%'",
+      accountFilter: "Salesforce Account.TigerPaw_Account_Status__c LIKE '%Unleashed%' AND Account.Type != 'Churn' AND Account.TigerPaw_Account_Status__c does not contain 'Churn'",
       migrationOppFilter: "Opportunity Type = 'Legacy Migration' OR Opportunity Name contains 'Legacy Migration'; Migrated = Closed Won",
       contrastGeneratedAt: contrast.generatedAt,
       contrastDefinition: 'Contact email matched to the current Contrast migration-webinar export in webinar-data.json. This is event participation/registration data; join-duration attendance is not available in the current export.'
