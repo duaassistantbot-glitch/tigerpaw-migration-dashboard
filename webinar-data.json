@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-10-16T15:26:18.844Z",
+  "generatedAt": "2026-12-14T18:36:37.216Z",
   "webinarName": "Webinar: See it for yourself. Introducing Rev.io PSA.",
   "registrationDateSplit": {
     "firstWebinarThrough": "2026-05-31",
     "june10From": "2026-06-01",
     "firstWebinar": {
-      "externalTotal": 177,
-      "uniqueAccounts": 106,
+      "externalTotal": 166,
+      "uniqueAccounts": 101,
       "byAudience": {
-        "Migrate Later": 68,
-        "Unknown": 87,
-        "Ready to Migrate": 22
+        "Migrate Later": 65,
+        "Unknown": 81,
+        "Ready to Migrate": 20
       },
       "byVertical": {
-        "MSP": 121,
-        "Integrator": 56
+        "MSP": 114,
+        "Integrator": 52
       },
       "registrants": [
         {
@@ -66,27 +66,11 @@
           "registrationDate": "2026-05-06"
         },
         {
-          "name": "Gigi Hasinger",
-          "email": "gigi.hasinger@hostedamerica.com",
-          "company": "Hosted America",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-05-06"
-        },
-        {
           "name": "Steve Jones",
           "email": "steve.jones@hostedamerica.com",
           "company": "Hosted America",
           "vertical": "MSP",
           "audience": "Migrate Later",
-          "registrationDate": "2026-05-06"
-        },
-        {
-          "name": "Jason Christenson",
-          "email": "jchristenson@rch-com.com",
-          "company": "RCH Communications",
-          "vertical": "Integrator",
-          "audience": "Unknown",
           "registrationDate": "2026-05-06"
         },
         {
@@ -138,14 +122,6 @@
           "registrationDate": "2026-05-11"
         },
         {
-          "name": "Nathan Ball",
-          "email": "nball@crccommunications.com",
-          "company": "CRC Communications Limited",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-05-11"
-        },
-        {
           "name": "Jim Scott",
           "email": "jscott@acredding.com",
           "company": "Advanced Concepts",
@@ -194,8 +170,8 @@
           "registrationDate": "2026-05-13"
         },
         {
-          "name": "James Filbin",
-          "email": "jdfilbin@beacontelecom.com",
+          "name": "James (Jim) Filbin",
+          "email": "jfilbin@beacontelecom.com",
           "company": "Beacon Telecom",
           "vertical": "MSP",
           "audience": "Unknown",
@@ -210,8 +186,8 @@
           "registrationDate": "2026-05-13"
         },
         {
-          "name": "Jim Filbin",
-          "email": "jfilbin@beacontelecom.com",
+          "name": "Jimmy Filbin",
+          "email": "jdfilbin@beacontelecom.com",
           "company": "Beacon Telecom",
           "vertical": "MSP",
           "audience": "Unknown",
@@ -238,14 +214,6 @@
           "email": "dtenenbaum@dtc4you.com",
           "company": "Digital Telecommunications",
           "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-05-13"
-        },
-        {
-          "name": "Mike Dividia",
-          "email": "mike@dividia.net",
-          "company": "Dividia",
-          "vertical": "Integrator",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-05-13"
         },
@@ -322,7 +290,7 @@
           "registrationDate": "2026-05-14"
         },
         {
-          "name": "David Nitzschke",
+          "name": "David Nitschke",
           "email": "davidn@tuiusa.com",
           "company": "Technology Unlimited",
           "vertical": "MSP",
@@ -336,14 +304,6 @@
           "vertical": "MSP",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-05-14"
-        },
-        {
-          "name": "Tom Dudek",
-          "email": "norcommcsi@gmail.com",
-          "company": "",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-05-15"
         },
         {
           "name": "Kathy Halsell",
@@ -474,14 +434,6 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Richard Memory Lane Computer Electronics LTD",
-          "email": "richard@memlane.ca",
-          "company": "Memory Lane Computers",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-15"
-        },
-        {
           "name": "Karrie Gadorus",
           "email": "karrie@mercsys.com",
           "company": "Mercury Systems Corporation",
@@ -490,7 +442,7 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Liz Chamas",
+          "name": "Liz .",
           "email": "liz@microagebasics.com",
           "company": "MicroAge Basics",
           "vertical": "MSP",
@@ -511,14 +463,6 @@
           "company": "NacTelligence Cloud Services",
           "vertical": "MSP",
           "audience": "Migrate Later",
-          "registrationDate": "2026-05-15"
-        },
-        {
-          "name": "Mike Mannino",
-          "email": "mmannino@optelbcs.com",
-          "company": "Optel BCS, Inc",
-          "vertical": "MSP",
-          "audience": "Unknown",
           "registrationDate": "2026-05-15"
         },
         {
@@ -602,14 +546,6 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Amanda Toews",
-          "email": "amanda.toews@phoneexperts.com",
-          "company": "The Phone Experts - Communications Ltd.",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-15"
-        },
-        {
           "name": "JON THOMAS",
           "email": "jmthomas@te-usa.com",
           "company": "Thomas Electronics Inc",
@@ -618,7 +554,7 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Matthew LaCroix",
+          "name": "Matt Lacroix",
           "email": "mlacroix@te-usa.com",
           "company": "Thomas Electronics Inc",
           "vertical": "MSP",
@@ -652,14 +588,6 @@
         {
           "name": "Jim Hoyle",
           "email": "jhoyle@audio-light.com",
-          "company": "Audio & Light, Inc.",
-          "vertical": "Integrator",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-18"
-        },
-        {
-          "name": "Sheryl Smith",
-          "email": "ssmith@audio-light.com",
           "company": "Audio & Light, Inc.",
           "vertical": "Integrator",
           "audience": "Unknown",
@@ -722,7 +650,7 @@
           "registrationDate": "2026-05-18"
         },
         {
-          "name": "ERIN MARTIN",
+          "name": "Erin Martin",
           "email": "eprince@htechus.com",
           "company": "Herring Technology",
           "vertical": "Integrator",
@@ -850,7 +778,7 @@
           "registrationDate": "2026-05-19"
         },
         {
-          "name": "Mary Ann Bachar",
+          "name": "Mary Anne Bachar",
           "email": "mbachar@eadv.com",
           "company": "Eastern American Data / Voice Inc.",
           "vertical": "MSP",
@@ -986,14 +914,6 @@
           "registrationDate": "2026-05-19"
         },
         {
-          "name": "Justin Scalzitti",
-          "email": "justin@virtualguard.com",
-          "company": "Virtual Guard",
-          "vertical": "Integrator",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-19"
-        },
-        {
           "name": "Andy Oliver",
           "email": "aoliver@ameritelinc.com",
           "company": "Ameritel Northridge",
@@ -1111,14 +1031,6 @@
           "company": "Emi Business Communications",
           "vertical": "MSP",
           "audience": "Migrate Later",
-          "registrationDate": "2026-05-21"
-        },
-        {
-          "name": "Ted Fiess",
-          "email": "tfiess@empire-pa.com",
-          "company": "Empire Communication Systems Inc",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
           "registrationDate": "2026-05-21"
         },
         {
@@ -1282,7 +1194,7 @@
           "registrationDate": "2026-05-21"
         },
         {
-          "name": "sfitzpatrick_46523 Beacon Telecom Inc",
+          "name": "Sasha Fitzpatrick",
           "email": "sfitzpatrick@beacontelecom.com",
           "company": "Beacon Telecom",
           "vertical": "MSP",
@@ -1436,16 +1348,16 @@
       ]
     },
     "june10": {
-      "externalTotal": 209,
-      "uniqueAccounts": 123,
+      "externalTotal": 186,
+      "uniqueAccounts": 117,
       "byAudience": {
-        "Migrate Later": 138,
-        "Unknown": 51,
-        "Ready to Migrate": 20
+        "Migrate Later": 124,
+        "Unknown": 47,
+        "Ready to Migrate": 15
       },
       "byVertical": {
-        "MSP": 177,
-        "Integrator": 32
+        "MSP": 156,
+        "Integrator": 30
       },
       "registrants": [
         {
@@ -1545,22 +1457,6 @@
           "registrationDate": "2026-06-24"
         },
         {
-          "name": "Stephanie Parker",
-          "email": "stephanie.parker@raven-tech.com",
-          "company": "Raven Tech LLC",
-          "vertical": "Integrator",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-25"
-        },
-        {
-          "name": "neil kirk",
-          "email": "nkirk@ppinc.ca",
-          "company": "A-Z Printers Plus",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-06-29"
-        },
-        {
           "name": "Colleen Houde",
           "email": "colleenh@actces.com",
           "company": "Advanced Communication Technologies",
@@ -1587,14 +1483,6 @@
         {
           "name": "Crystal Sage",
           "email": "crystal.sage@cerento.com",
-          "company": "Wyoming.com",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-07-03"
-        },
-        {
-          "name": "Raeleen Montoya",
-          "email": "raeleen.montoya@cerento.com",
           "company": "Wyoming.com",
           "vertical": "MSP",
           "audience": "Migrate Later",
@@ -1639,6 +1527,14 @@
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-10-01"
+        },
+        {
+          "name": "Caryn Sunshine Communications Mgt LLC - Broadstar",
+          "email": "carynj@broadstar.com",
+          "company": "Sunshine Communications Mgt LLC - Broadstar",
+          "vertical": "MSP",
+          "audience": "Migrate Later",
+          "registrationDate": "2026-11-18"
         },
         {
           "name": "Chris Chao",
@@ -1700,14 +1596,6 @@
           "name": "Douglas Smith",
           "email": "doug@baystateoffice.com",
           "company": "Baystate Office Solutions",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-02"
-        },
-        {
-          "name": "Fred Dekeyser",
-          "email": "fred.dekeyser@centerpointit.com",
-          "company": "Centerpoint IT",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-02"
@@ -1825,14 +1713,6 @@
           "registrationDate": "2026-06-02"
         },
         {
-          "name": "Steve Klose",
-          "email": "sklose@premcom.com",
-          "company": "PremCom",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-02"
-        },
-        {
           "name": "Tim Ricketts",
           "email": "tim@tdaniels.com",
           "company": "T. Daniels Consulting, Inc.",
@@ -1843,7 +1723,7 @@
         {
           "name": "Jordan Ray",
           "email": "jordan.ray@4ditsolutions.com",
-          "company": "4D IT Solutions",
+          "company": "4D IT",
           "vertical": "MSP",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-06-03"
@@ -1865,25 +1745,9 @@
           "registrationDate": "2026-06-03"
         },
         {
-          "name": "Service Desk",
-          "email": "service@ctsservices.com",
-          "company": "CTS Services",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-03"
-        },
-        {
-          "name": "Alan Ritchie",
-          "email": "aritchie@easterndatacomm.com",
-          "company": "Eastern DataComm",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-03"
-        },
-        {
           "name": "Daniela Gonzalez",
           "email": "dgonzalez@easterndatacomm.com",
-          "company": "Eastern DataComm",
+          "company": "Eastern Datacomm",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-03"
@@ -1977,14 +1841,6 @@
           "registrationDate": "2026-06-03"
         },
         {
-          "name": "Empire-PA .",
-          "email": "lruston@empire-pa.com",
-          "company": "Votacall",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-06-03"
-        },
-        {
           "name": "Jacob Getzelman",
           "email": "jacob@electronicspecialtiesinc.com",
           "company": "Electronic Specialties, Inc",
@@ -1993,7 +1849,7 @@
           "registrationDate": "2026-06-04"
         },
         {
-          "name": "Pat Sullivan",
+          "name": "Patrick Sullivan",
           "email": "pat@hebusa.com",
           "company": "Hoosier Equipment Brokers",
           "vertical": "Integrator",
@@ -2004,14 +1860,6 @@
           "name": "Becky Hockman",
           "email": "bhockman@hy-vee.com",
           "company": "HyVee, Inc. dba A+ Communications & Security",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-04"
-        },
-        {
-          "name": "Nadine Lichty",
-          "email": "nlichty@ideanetworks.ca",
-          "company": "Idea Networks Inc.",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-04"
@@ -2081,7 +1929,7 @@
           "registrationDate": "2026-06-08"
         },
         {
-          "name": "Kimberly Doing Things Simply, Inc.",
+          "name": "Kimberly Bridge",
           "email": "kimberly@dtsinc.ca",
           "company": "Doing Things Simply",
           "vertical": "Integrator",
@@ -2089,33 +1937,9 @@
           "registrationDate": "2026-06-08"
         },
         {
-          "name": "Lori Olteanu",
-          "email": "lori@empire-team.com",
-          "company": "ECI-Empire Communications",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-08"
-        },
-        {
-          "name": "Michael Castellano JR",
+          "name": "Michael Castellano",
           "email": "michaeljr@g1c.net",
           "company": "Grand Central Station Internet Services, Inc.",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-08"
-        },
-        {
-          "name": "Joe Marinello",
-          "email": "jmarinello@jctnj.com",
-          "company": "JCT Solutions",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-08"
-        },
-        {
-          "name": "Tammy Barry",
-          "email": "tbarry@premcom.com",
-          "company": "PremCom",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-08"
@@ -2150,14 +1974,6 @@
           "company": "Atlantic Security & Telecom Solutions, Inc.",
           "vertical": "Integrator",
           "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-09"
-        },
-        {
-          "name": "Emily Guyer",
-          "email": "eguyer@ccm2.com",
-          "company": "CC&M Inc.",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
           "registrationDate": "2026-06-09"
         },
         {
@@ -2257,14 +2073,6 @@
           "registrationDate": "2026-06-09"
         },
         {
-          "name": "Kathy Wray",
-          "email": "kathy@southeastern.net",
-          "company": "Southeastern TeleCommunications",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-09"
-        },
-        {
           "name": "Josh Daisy",
           "email": "jdaisy@tdsnetworks.com",
           "company": "TDS-Phone",
@@ -2297,14 +2105,6 @@
           "registrationDate": "2026-06-09"
         },
         {
-          "name": "Dorenda Lohmer",
-          "email": "dorenda@uni-sys.com",
-          "company": "Universal Systems",
-          "vertical": "Integrator",
-          "audience": "Unknown",
-          "registrationDate": "2026-06-09"
-        },
-        {
           "name": "Kenny Bertin",
           "email": "kennyb@wsbcs.net",
           "company": "WSB Computer Services, Inc.",
@@ -2329,7 +2129,7 @@
           "registrationDate": "2026-06-10"
         },
         {
-          "name": "Mike Hogan",
+          "name": "Michael Hogan",
           "email": "mhogan@andersonpump.com",
           "company": "Anderson Pump Service",
           "vertical": "MSP",
@@ -2388,14 +2188,6 @@
           "name": "Chris Quick",
           "email": "cquick@grcs.com",
           "company": "Greenbrier Communications",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-10"
-        },
-        {
-          "name": "Linda Wheeler",
-          "email": "linda.wheeler@onlineaplus.com",
-          "company": "HyVee, Inc. dba A+ Communications & Security",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-10"
@@ -2537,14 +2329,6 @@
           "registrationDate": "2026-07-07"
         },
         {
-          "name": "Tom Wilson",
-          "email": "twilson@ustele.com",
-          "company": "Ustele Inc.",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-10-02"
-        },
-        {
           "name": "Holly Whipple",
           "email": "holly@areawidecomm.com",
           "company": "Area Wide Communications, LLC",
@@ -2559,22 +2343,6 @@
           "vertical": "MSP",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-06-09"
-        },
-        {
-          "name": "Michelle Carlow",
-          "email": "mcarlow@ctsservices.com",
-          "company": "CTS Services",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-10"
-        },
-        {
-          "name": "Sherrill Belew",
-          "email": "sbelew@areawidecomm.com",
-          "company": "Area Wide Communications, LLC",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-16"
         },
         {
           "name": "Peter Wilkenshoff",
@@ -2611,14 +2379,6 @@
         {
           "name": "Jim Cochran",
           "email": "jcochran@premcom.com",
-          "company": "PremCom",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-16"
-        },
-        {
-          "name": "Joe Griffo",
-          "email": "jgriffo@premcom.com",
           "company": "PremCom",
           "vertical": "MSP",
           "audience": "Migrate Later",
@@ -2737,14 +2497,6 @@
           "registrationDate": "2026-06-22"
         },
         {
-          "name": "Ethan Blumenfeld",
-          "email": "eblumenfeld@easterndatacomm.com",
-          "company": "Eastern DataComm",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-22"
-        },
-        {
           "name": "Alexis Tommer",
           "email": "atommer@etgsystems.com",
           "company": "ETG Systems",
@@ -2789,14 +2541,6 @@
           "email": "sspackeen@avinnovations.com",
           "company": "AV Innovations",
           "vertical": "Integrator",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-23"
-        },
-        {
-          "name": "Mike Castellano",
-          "email": "mike@g1c.net",
-          "company": "Grand Central Station Internet Services, Inc.",
-          "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-23"
         },
@@ -2873,7 +2617,7 @@
           "registrationDate": "2026-06-29"
         },
         {
-          "name": "Vinnie Brothers Lazer Svc",
+          "name": "Vince Chisler",
           "email": "vinnie@brotherslazer.com",
           "company": "Brothers Lazer Svc",
           "vertical": "MSP",
@@ -3097,22 +2841,6 @@
           "registrationDate": "2026-07-15"
         },
         {
-          "name": "Michael Mccarthy",
-          "email": "mmccarthy@premcom.com",
-          "company": "PremCom",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-07-20"
-        },
-        {
-          "name": "Mandy Hughs",
-          "email": "mandyh@rssts.com",
-          "company": "RSS (Restaurant Service Solutions)",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-08-07"
-        },
-        {
           "name": "Gary Aveni",
           "email": "gaveni@profcom.com",
           "company": "Professional Communication Solutions",
@@ -3128,18 +2856,18 @@
       "key": "may21",
       "title": "May 21 Webinar",
       "eventDate": "2026-05-21T18:00:00Z",
-      "rawTotal": 194,
-      "externalTotal": 189,
+      "rawTotal": 181,
+      "externalTotal": 176,
       "internalExcluded": 5,
-      "uniqueAccounts": 110,
+      "uniqueAccounts": 104,
       "byAudience": {
-        "Migrate Later": 77,
-        "Unknown": 89,
-        "Ready to Migrate": 23
+        "Migrate Later": 73,
+        "Unknown": 82,
+        "Ready to Migrate": 21
       },
       "byVertical": {
-        "MSP": 135,
-        "Integrator": 54
+        "MSP": 127,
+        "Integrator": 49
       },
       "lastWeek": {
         "start": "2026-05-25",
@@ -3247,27 +2975,11 @@
           "registrationDate": "2026-05-06"
         },
         {
-          "name": "Gigi Hasinger",
-          "email": "gigi.hasinger@hostedamerica.com",
-          "company": "Hosted America",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-05-06"
-        },
-        {
           "name": "Steve Jones",
           "email": "steve.jones@hostedamerica.com",
           "company": "Hosted America",
           "vertical": "MSP",
           "audience": "Migrate Later",
-          "registrationDate": "2026-05-06"
-        },
-        {
-          "name": "Jason Christenson",
-          "email": "jchristenson@rch-com.com",
-          "company": "RCH Communications",
-          "vertical": "Integrator",
-          "audience": "Unknown",
           "registrationDate": "2026-05-06"
         },
         {
@@ -3319,14 +3031,6 @@
           "registrationDate": "2026-05-11"
         },
         {
-          "name": "Nathan Ball",
-          "email": "nball@crccommunications.com",
-          "company": "CRC Communications Limited",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-05-11"
-        },
-        {
           "name": "Jim Scott",
           "email": "jscott@acredding.com",
           "company": "Advanced Concepts",
@@ -3375,8 +3079,8 @@
           "registrationDate": "2026-05-13"
         },
         {
-          "name": "James Filbin",
-          "email": "jdfilbin@beacontelecom.com",
+          "name": "James (Jim) Filbin",
+          "email": "jfilbin@beacontelecom.com",
           "company": "Beacon Telecom",
           "vertical": "MSP",
           "audience": "Unknown",
@@ -3391,8 +3095,8 @@
           "registrationDate": "2026-05-13"
         },
         {
-          "name": "Jim Filbin",
-          "email": "jfilbin@beacontelecom.com",
+          "name": "Jimmy Filbin",
+          "email": "jdfilbin@beacontelecom.com",
           "company": "Beacon Telecom",
           "vertical": "MSP",
           "audience": "Unknown",
@@ -3419,14 +3123,6 @@
           "email": "dtenenbaum@dtc4you.com",
           "company": "Digital Telecommunications",
           "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-05-13"
-        },
-        {
-          "name": "Mike Dividia",
-          "email": "mike@dividia.net",
-          "company": "Dividia",
-          "vertical": "Integrator",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-05-13"
         },
@@ -3503,7 +3199,7 @@
           "registrationDate": "2026-05-14"
         },
         {
-          "name": "David Nitzschke",
+          "name": "David Nitschke",
           "email": "davidn@tuiusa.com",
           "company": "Technology Unlimited",
           "vertical": "MSP",
@@ -3517,14 +3213,6 @@
           "vertical": "MSP",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-05-14"
-        },
-        {
-          "name": "Tom Dudek",
-          "email": "norcommcsi@gmail.com",
-          "company": "",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-05-15"
         },
         {
           "name": "Kathy Halsell",
@@ -3655,14 +3343,6 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Richard Memory Lane Computer Electronics LTD",
-          "email": "richard@memlane.ca",
-          "company": "Memory Lane Computers",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-15"
-        },
-        {
           "name": "Karrie Gadorus",
           "email": "karrie@mercsys.com",
           "company": "Mercury Systems Corporation",
@@ -3671,7 +3351,7 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Liz Chamas",
+          "name": "Liz .",
           "email": "liz@microagebasics.com",
           "company": "MicroAge Basics",
           "vertical": "MSP",
@@ -3692,14 +3372,6 @@
           "company": "NacTelligence Cloud Services",
           "vertical": "MSP",
           "audience": "Migrate Later",
-          "registrationDate": "2026-05-15"
-        },
-        {
-          "name": "Mike Mannino",
-          "email": "mmannino@optelbcs.com",
-          "company": "Optel BCS, Inc",
-          "vertical": "MSP",
-          "audience": "Unknown",
           "registrationDate": "2026-05-15"
         },
         {
@@ -3783,14 +3455,6 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Amanda Toews",
-          "email": "amanda.toews@phoneexperts.com",
-          "company": "The Phone Experts - Communications Ltd.",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-15"
-        },
-        {
           "name": "JON THOMAS",
           "email": "jmthomas@te-usa.com",
           "company": "Thomas Electronics Inc",
@@ -3799,7 +3463,7 @@
           "registrationDate": "2026-05-15"
         },
         {
-          "name": "Matthew LaCroix",
+          "name": "Matt Lacroix",
           "email": "mlacroix@te-usa.com",
           "company": "Thomas Electronics Inc",
           "vertical": "MSP",
@@ -3833,14 +3497,6 @@
         {
           "name": "Jim Hoyle",
           "email": "jhoyle@audio-light.com",
-          "company": "Audio & Light, Inc.",
-          "vertical": "Integrator",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-18"
-        },
-        {
-          "name": "Sheryl Smith",
-          "email": "ssmith@audio-light.com",
           "company": "Audio & Light, Inc.",
           "vertical": "Integrator",
           "audience": "Unknown",
@@ -3903,7 +3559,7 @@
           "registrationDate": "2026-05-18"
         },
         {
-          "name": "ERIN MARTIN",
+          "name": "Erin Martin",
           "email": "eprince@htechus.com",
           "company": "Herring Technology",
           "vertical": "Integrator",
@@ -4031,7 +3687,7 @@
           "registrationDate": "2026-05-19"
         },
         {
-          "name": "Mary Ann Bachar",
+          "name": "Mary Anne Bachar",
           "email": "mbachar@eadv.com",
           "company": "Eastern American Data / Voice Inc.",
           "vertical": "MSP",
@@ -4167,14 +3823,6 @@
           "registrationDate": "2026-05-19"
         },
         {
-          "name": "Justin Scalzitti",
-          "email": "justin@virtualguard.com",
-          "company": "Virtual Guard",
-          "vertical": "Integrator",
-          "audience": "Unknown",
-          "registrationDate": "2026-05-19"
-        },
-        {
           "name": "Andy Oliver",
           "email": "aoliver@ameritelinc.com",
           "company": "Ameritel Northridge",
@@ -4292,14 +3940,6 @@
           "company": "Emi Business Communications",
           "vertical": "MSP",
           "audience": "Migrate Later",
-          "registrationDate": "2026-05-21"
-        },
-        {
-          "name": "Ted Fiess",
-          "email": "tfiess@empire-pa.com",
-          "company": "Empire Communication Systems Inc",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
           "registrationDate": "2026-05-21"
         },
         {
@@ -4463,7 +4103,7 @@
           "registrationDate": "2026-05-21"
         },
         {
-          "name": "sfitzpatrick_46523 Beacon Telecom Inc",
+          "name": "Sasha Fitzpatrick",
           "email": "sfitzpatrick@beacontelecom.com",
           "company": "Beacon Telecom",
           "vertical": "MSP",
@@ -4615,22 +4255,6 @@
           "registrationDate": "2026-06-24"
         },
         {
-          "name": "Stephanie Parker",
-          "email": "stephanie.parker@raven-tech.com",
-          "company": "Raven Tech LLC",
-          "vertical": "Integrator",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-25"
-        },
-        {
-          "name": "neil kirk",
-          "email": "nkirk@ppinc.ca",
-          "company": "A-Z Printers Plus",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-06-29"
-        },
-        {
           "name": "Colleen Houde",
           "email": "colleenh@actces.com",
           "company": "Advanced Communication Technologies",
@@ -4657,14 +4281,6 @@
         {
           "name": "Crystal Sage",
           "email": "crystal.sage@cerento.com",
-          "company": "Wyoming.com",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-07-03"
-        },
-        {
-          "name": "Raeleen Montoya",
-          "email": "raeleen.montoya@cerento.com",
           "company": "Wyoming.com",
           "vertical": "MSP",
           "audience": "Migrate Later",
@@ -4709,6 +4325,14 @@
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-10-01"
+        },
+        {
+          "name": "Caryn Sunshine Communications Mgt LLC - Broadstar",
+          "email": "carynj@broadstar.com",
+          "company": "Sunshine Communications Mgt LLC - Broadstar",
+          "vertical": "MSP",
+          "audience": "Migrate Later",
+          "registrationDate": "2026-11-18"
         }
       ]
     },
@@ -4718,18 +4342,18 @@
       "eventDate": "2026-06-10T19:00:00Z",
       "startDate": "2026-06-10T00:00:00Z",
       "endDate": "2026-06-11T00:00:00Z",
-      "rawTotal": 127,
-      "externalTotal": 125,
-      "internalExcluded": 2,
-      "uniqueAccounts": 79,
+      "rawTotal": 112,
+      "externalTotal": 111,
+      "internalExcluded": 1,
+      "uniqueAccounts": 73,
       "byAudience": {
-        "Migrate Later": 87,
-        "Ready to Migrate": 10,
-        "Unknown": 28
+        "Migrate Later": 78,
+        "Ready to Migrate": 8,
+        "Unknown": 25
       },
       "byVertical": {
-        "Integrator": 22,
-        "MSP": 103
+        "Integrator": 21,
+        "MSP": 90
       },
       "lastWeek": {
         "start": "2026-05-25",
@@ -5004,14 +4628,6 @@
           "registrationDate": "2026-06-02"
         },
         {
-          "name": "Fred Dekeyser",
-          "email": "fred.dekeyser@centerpointit.com",
-          "company": "Centerpoint IT",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-02"
-        },
-        {
           "name": "Tyler Stone",
           "email": "tyler.stone@centerpointit.com",
           "company": "Centerpoint IT",
@@ -5124,14 +4740,6 @@
           "registrationDate": "2026-06-02"
         },
         {
-          "name": "Steve Klose",
-          "email": "sklose@premcom.com",
-          "company": "PremCom",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-02"
-        },
-        {
           "name": "Tim Ricketts",
           "email": "tim@tdaniels.com",
           "company": "T. Daniels Consulting, Inc.",
@@ -5142,7 +4750,7 @@
         {
           "name": "Jordan Ray",
           "email": "jordan.ray@4ditsolutions.com",
-          "company": "4D IT Solutions",
+          "company": "4D IT",
           "vertical": "MSP",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-06-03"
@@ -5164,25 +4772,9 @@
           "registrationDate": "2026-06-03"
         },
         {
-          "name": "Service Desk",
-          "email": "service@ctsservices.com",
-          "company": "CTS Services",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-03"
-        },
-        {
-          "name": "Alan Ritchie",
-          "email": "aritchie@easterndatacomm.com",
-          "company": "Eastern DataComm",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-03"
-        },
-        {
           "name": "Daniela Gonzalez",
           "email": "dgonzalez@easterndatacomm.com",
-          "company": "Eastern DataComm",
+          "company": "Eastern Datacomm",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-03"
@@ -5276,14 +4868,6 @@
           "registrationDate": "2026-06-03"
         },
         {
-          "name": "Empire-PA .",
-          "email": "lruston@empire-pa.com",
-          "company": "Votacall",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-06-03"
-        },
-        {
           "name": "Jacob Getzelman",
           "email": "jacob@electronicspecialtiesinc.com",
           "company": "Electronic Specialties, Inc",
@@ -5292,7 +4876,7 @@
           "registrationDate": "2026-06-04"
         },
         {
-          "name": "Pat Sullivan",
+          "name": "Patrick Sullivan",
           "email": "pat@hebusa.com",
           "company": "Hoosier Equipment Brokers",
           "vertical": "Integrator",
@@ -5303,14 +4887,6 @@
           "name": "Becky Hockman",
           "email": "bhockman@hy-vee.com",
           "company": "HyVee, Inc. dba A+ Communications & Security",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-04"
-        },
-        {
-          "name": "Nadine Lichty",
-          "email": "nlichty@ideanetworks.ca",
-          "company": "Idea Networks Inc.",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-04"
@@ -5380,7 +4956,7 @@
           "registrationDate": "2026-06-08"
         },
         {
-          "name": "Kimberly Doing Things Simply, Inc.",
+          "name": "Kimberly Bridge",
           "email": "kimberly@dtsinc.ca",
           "company": "Doing Things Simply",
           "vertical": "Integrator",
@@ -5388,33 +4964,9 @@
           "registrationDate": "2026-06-08"
         },
         {
-          "name": "Lori Olteanu",
-          "email": "lori@empire-team.com",
-          "company": "ECI-Empire Communications",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-08"
-        },
-        {
-          "name": "Michael Castellano JR",
+          "name": "Michael Castellano",
           "email": "michaeljr@g1c.net",
           "company": "Grand Central Station Internet Services, Inc.",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-08"
-        },
-        {
-          "name": "Joe Marinello",
-          "email": "jmarinello@jctnj.com",
-          "company": "JCT Solutions",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-08"
-        },
-        {
-          "name": "Tammy Barry",
-          "email": "tbarry@premcom.com",
-          "company": "PremCom",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-08"
@@ -5449,14 +5001,6 @@
           "company": "Atlantic Security & Telecom Solutions, Inc.",
           "vertical": "Integrator",
           "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-09"
-        },
-        {
-          "name": "Emily Guyer",
-          "email": "eguyer@ccm2.com",
-          "company": "CC&M Inc.",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
           "registrationDate": "2026-06-09"
         },
         {
@@ -5556,14 +5100,6 @@
           "registrationDate": "2026-06-09"
         },
         {
-          "name": "Kathy Wray",
-          "email": "kathy@southeastern.net",
-          "company": "Southeastern TeleCommunications",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-09"
-        },
-        {
           "name": "Josh Daisy",
           "email": "jdaisy@tdsnetworks.com",
           "company": "TDS-Phone",
@@ -5596,14 +5132,6 @@
           "registrationDate": "2026-06-09"
         },
         {
-          "name": "Dorenda Lohmer",
-          "email": "dorenda@uni-sys.com",
-          "company": "Universal Systems",
-          "vertical": "Integrator",
-          "audience": "Unknown",
-          "registrationDate": "2026-06-09"
-        },
-        {
           "name": "Kenny Bertin",
           "email": "kennyb@wsbcs.net",
           "company": "WSB Computer Services, Inc.",
@@ -5628,7 +5156,7 @@
           "registrationDate": "2026-06-10"
         },
         {
-          "name": "Mike Hogan",
+          "name": "Michael Hogan",
           "email": "mhogan@andersonpump.com",
           "company": "Anderson Pump Service",
           "vertical": "MSP",
@@ -5687,14 +5215,6 @@
           "name": "Chris Quick",
           "email": "cquick@grcs.com",
           "company": "Greenbrier Communications",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-10"
-        },
-        {
-          "name": "Linda Wheeler",
-          "email": "linda.wheeler@onlineaplus.com",
-          "company": "HyVee, Inc. dba A+ Communications & Security",
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-10"
@@ -5834,14 +5354,6 @@
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-07-07"
-        },
-        {
-          "name": "Tom Wilson",
-          "email": "twilson@ustele.com",
-          "company": "Ustele Inc.",
-          "vertical": "MSP",
-          "audience": "Unknown",
-          "registrationDate": "2026-10-02"
         }
       ]
     },
@@ -5851,17 +5363,17 @@
       "eventDate": "2026-06-29T19:00:00Z",
       "startDate": "2026-06-29T00:00:00Z",
       "endDate": "2026-06-30T00:00:00Z",
-      "rawTotal": 73,
-      "externalTotal": 72,
+      "rawTotal": 66,
+      "externalTotal": 65,
       "internalExcluded": 1,
-      "uniqueAccounts": 51,
+      "uniqueAccounts": 48,
       "byAudience": {
-        "Ready to Migrate": 9,
+        "Ready to Migrate": 6,
         "Unknown": 21,
-        "Migrate Later": 42
+        "Migrate Later": 38
       },
       "byVertical": {
-        "MSP": 60,
+        "MSP": 53,
         "Integrator": 12
       },
       "lastWeek": {
@@ -5889,22 +5401,6 @@
           "vertical": "MSP",
           "audience": "Ready to Migrate",
           "registrationDate": "2026-06-09"
-        },
-        {
-          "name": "Michelle Carlow",
-          "email": "mcarlow@ctsservices.com",
-          "company": "CTS Services",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-10"
-        },
-        {
-          "name": "Sherrill Belew",
-          "email": "sbelew@areawidecomm.com",
-          "company": "Area Wide Communications, LLC",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-16"
         },
         {
           "name": "Peter Wilkenshoff",
@@ -5941,14 +5437,6 @@
         {
           "name": "Jim Cochran",
           "email": "jcochran@premcom.com",
-          "company": "PremCom",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-16"
-        },
-        {
-          "name": "Joe Griffo",
-          "email": "jgriffo@premcom.com",
           "company": "PremCom",
           "vertical": "MSP",
           "audience": "Migrate Later",
@@ -6067,14 +5555,6 @@
           "registrationDate": "2026-06-22"
         },
         {
-          "name": "Ethan Blumenfeld",
-          "email": "eblumenfeld@easterndatacomm.com",
-          "company": "Eastern DataComm",
-          "vertical": "MSP",
-          "audience": "Ready to Migrate",
-          "registrationDate": "2026-06-22"
-        },
-        {
           "name": "Alexis Tommer",
           "email": "atommer@etgsystems.com",
           "company": "ETG Systems",
@@ -6119,14 +5599,6 @@
           "email": "sspackeen@avinnovations.com",
           "company": "AV Innovations",
           "vertical": "Integrator",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-06-23"
-        },
-        {
-          "name": "Mike Castellano",
-          "email": "mike@g1c.net",
-          "company": "Grand Central Station Internet Services, Inc.",
-          "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-06-23"
         },
@@ -6203,7 +5675,7 @@
           "registrationDate": "2026-06-29"
         },
         {
-          "name": "Vinnie Brothers Lazer Svc",
+          "name": "Vince Chisler",
           "email": "vinnie@brotherslazer.com",
           "company": "Brothers Lazer Svc",
           "vertical": "MSP",
@@ -6425,22 +5897,6 @@
           "vertical": "MSP",
           "audience": "Migrate Later",
           "registrationDate": "2026-07-15"
-        },
-        {
-          "name": "Michael Mccarthy",
-          "email": "mmccarthy@premcom.com",
-          "company": "PremCom",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-07-20"
-        },
-        {
-          "name": "Mandy Hughs",
-          "email": "mandyh@rssts.com",
-          "company": "RSS (Restaurant Service Solutions)",
-          "vertical": "MSP",
-          "audience": "Migrate Later",
-          "registrationDate": "2026-08-07"
         },
         {
           "name": "Gary Aveni",
